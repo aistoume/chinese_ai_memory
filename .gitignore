@@ -1,0 +1,8 @@
+# Claude Code 私设
+.claude/settings.local.json
+
+# macOS
+.DS_Store
+
+# 试装临时痕迹
+/tmp/
